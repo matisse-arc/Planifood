@@ -1,0 +1,2 @@
+# Planifood
+Planifood app policy
